@@ -21,7 +21,7 @@ The primary things you would want to change in this file is
 
 There is a bit of confusion with `coin_offset`. This is the number of zeros your coin has for example Monero has 12 zeros so it will have 1 followed by 12 zeros. To get Discord ID's for the admins you can follow the directions from this [tutorial](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-). 
 
-## Discord
+## Discord & Execution 
 You need a Discord token to get this token you need to navigate to [My Apps](https://discordapp.com/developers/applications/me) on Discord's developers page. `Create an application` and give it a name and a description after creating the app click `Bot` in the side bar and `Add Bot`. Under token click `copy` and run TIPBOT. It'll prompt you for which coin configuration you would like to use then ask for the token you just copied. Paste into the terminal and hit enter.
 
 Finally you'll need to add TIPBOT to your Discord server. This can be done by clicking `General Information` in the side bar of the page you clicked `Bot` in a previous step. On that page you should see a bunch of numbers with the header `Client ID` above it. Replace `CLIENTID` in this URL https://discordapp.com/oauth2/authorize?client_id=CLIENTID&scope=bot with your own client id. Follow the instructions on screen. 
