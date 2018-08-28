@@ -7,7 +7,7 @@ If you wish to move Tipbot to another folder you must also move these files/file
 * TIPBOT.json 
 
 ## Custom Coins
-In the `Coins/` directory several templates for coins is given. Copy any one of those templates and change the copy's name to your own coins name.
+In the `Coins/` directory several templates for coins are given. Copy any one of those templates and change the copy's name to your own coins name.
 
 The primary things you would want to change in this file is
 * Admins
