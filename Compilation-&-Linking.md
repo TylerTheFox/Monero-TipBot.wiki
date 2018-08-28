@@ -21,6 +21,8 @@ Monero Tipbot is tested and developed on Visual Studio 2017. Any other version o
 
 Compiling and linking on Visual Studio is simple. To compile on Visual Studio 2017 in the top left click `File` select `Open` then select `CMake` then navigate to where Monero Tipbot is and click `CMakeLists.txt`. Change the default build mode from `x86-Debug` to `x86-Release` and build. Everything should be configured to work out of the box after that point. 
 
+You're also going to need to place the dlls from `extern\poco-1.9.0\bin` in the same folder where Tipbot is compiled.
+
 Note: `x64-Release` and `x64-Debug` is not supported due to issues with sleepy-discord.
 
 ## Linux (CMake)
