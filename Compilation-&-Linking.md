@@ -9,7 +9,7 @@ Monero Tipbot uses the following compiled dependencies
 * OpenSSL 1.0.2g
 * libcurl4 w/ OpenSSL 
 
-All of these libraries are precompiled for you. For any newer OpenSSL version or libcurl sleepy discord will have to be manually recompiled. To manually recompile you must clone sleepy discord and compile it from this [link.](https://github.com/yourWaifu/sleepy-discord) Then you should place the new headers in `extern/sleepy-discord/include/` and the new .lib or .a file in `extern/sleepy-discord/lib/`.
+All of these libraries are precompiled for you. For any newer OpenSSL version or libcurl sleepy-discord will have to be manually recompiled. To manually recompile you must clone sleepy discord and compile it from this [link.](https://github.com/yourWaifu/sleepy-discord) Then you should place the new headers in `extern/sleepy-discord/include/` and the new .lib or .a file in `extern/sleepy-discord/lib/`.
 
 Requires at minimum a compiler with C++14 support. 
 
@@ -21,7 +21,7 @@ Monero Tipbot is tested and developed on Visual Studio 2017. Any other version o
 
 Compiling and linking on Visual Studio is simple. To compile on Visual Studio 2017 in the top left click `File` select `Open` then select `CMake` then navigate to where Monero Tipbot is and click `CMakeLists.txt`. Change the default build mode from `x86-Debug` to `x86-Release` and build. Everything should be configured to work out of the box after that point. 
 
-Note: `x64-Release` and `x64-Debug` is not supported due to issues with sleepy discord.
+Note: `x64-Release` and `x64-Debug` is not supported due to issues with sleepy-discord.
 
 ## Linux (CMake)
 Navigate your way to where Monero Tipbot is located. Execute the command `cmake .` which will configure Tipbot in the default configuration which is release mode or `cmake . -DNO_CHAISCRIPT` for no script engine. Then to build Tipbot type `make` and Tipbot will automatically build to the current directory with an output file name `TIPBOT`
