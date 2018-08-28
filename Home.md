@@ -8,7 +8,7 @@ Monero Tipbot is an cross platform open-source bot which can manage Monero (and 
 ## Who uses Monero Tipbot
 Monero Tipbot was originally developed for Intense Coin, now known as Lethean (https://www.lethean.io/), to help with community engagement but has since been adopted by Masari (https://getmasari.org/). 
 
-For questions or support requests please don't make a ticket but use our Discord (https://discord.gg/rpTU2T) also there is a working Tipbot in that Discord if you want to try it out first. 
+For questions or support requests please don't make a issue but use the Discord (https://discord.gg/rpTU2T) also there is a working Tipbot in that Discord if you want to try it out first. 
 
 I'd suggest you use the develop branch until 3.0 is released as that's the most recent as I'm waiting for issues with a third party library to be fixed before publishing 3.0 but its essentially done. 
 
