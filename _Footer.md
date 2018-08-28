@@ -1,3 +1,5 @@
+Doc Version: 1.0 -- **This doc is intended for the develop branch of this project.**
+
 © Brandan Tyler Lasley 2018
 * BTC: 1KsX66J98WMgtSbFA5UZhVDn1iuhN5B6Hm
 * ITNS: iz5ZrkSjiYiCMMzPKY8JANbHuyChEHh8aEVHNCcRa2nFaSKPqKwGCGuUMUMNWRyTNKewpk9vHFTVsHu32X3P8QJD21mfWJogf
