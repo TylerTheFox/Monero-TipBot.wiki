@@ -1,4 +1,4 @@
-If you're using precompiled Monero Tipbot you can skip this.
+If you're using precompiled Monero Tipbot you can skip to Setup.
 
 ## Basic Information
 Monero Tipbot uses the following compiled dependencies
