@@ -1,5 +1,3 @@
-# Compiling/Linking
-
 If you're using precompiled Monero Tipbot you can skip this.
 
 ## Basic Information
